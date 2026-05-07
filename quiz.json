@@ -1,0 +1,96 @@
+{
+  "sections": [
+    {
+      "id": 1,
+      "title": "Pre-Colonial Era",
+      "description": "Learn about Rwanda's ancient kingdoms and societies",
+      "quiz": [
+        {
+          "id": 1,
+          "question": "What was the main social structure in the Kingdom of Rwanda before colonization?",
+          "options": ["Based on cattle and agriculture", "Based on democratic votes", "Based on military strength", "Based on religious authority"],
+          "correct": 0,
+          "explanation": "The Kingdom of Rwanda had a hierarchical society based on cattle ownership and agriculture.",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Traditional_haircut.jpg"
+        },
+        {
+          "id": 2,
+          "question": "How many major ethnic groups were present in Rwanda before colonization?",
+          "options": ["2", "3", "4", "5"],
+          "correct": 1,
+          "explanation": "The Tutsi, Hutu, and Twa were the main ethnic groups in pre-colonial Rwanda.",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Rwanda_map.png/800px-Rwanda_map.png"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Colonial Period",
+      "description": "Discover how European colonization changed Rwanda",
+      "quiz": [
+        {
+          "id": 1,
+          "question": "Which country colonized Rwanda first?",
+          "options": ["France", "Germany", "Belgium", "Italy"],
+          "correct": 1,
+          "explanation": "Germany colonized Rwanda in 1897. Belgium took over after World War I.",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Rwanda_map.png/800px-Rwanda_map.png"
+        },
+        {
+          "id": 2,
+          "question": "What was one of the most damaging colonial policies?",
+          "options": ["Free education for all", "Issuing identity cards classifying people by ethnicity", "Building hospitals", "Improving agriculture"],
+          "correct": 1,
+          "explanation": "Colonial powers issued identity cards that classified people by ethnicity, deepening divisions between groups.",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Rwanda_map.png/800px-Rwanda_map.png"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "1994 Genocide",
+      "description": "Understand this tragic period in history",
+      "quiz": [
+        {
+          "id": 1,
+          "question": "How many people were killed in the Rwandan Genocide?",
+          "options": ["Approximately 100,000", "Approximately 500,000", "Approximately 800,000", "Approximately 1,000,000"],
+          "correct": 2,
+          "explanation": "Approximately 800,000 people were killed in just 100 days during the 1994 genocide.",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Rwanda_map.png/800px-Rwanda_map.png"
+        },
+        {
+          "id": 2,
+          "question": "What event triggered the genocide?",
+          "options": ["A failed election", "The assassination of President Habyarimana", "A natural disaster", "Foreign invasion"],
+          "correct": 1,
+          "explanation": "The assassination of President Habyarimana on April 6, 1994, triggered the genocide.",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Rwanda_map.png/800px-Rwanda_map.png"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Post-Genocide Era",
+      "description": "Explore Rwanda's recovery and development",
+      "quiz": [
+        {
+          "id": 1,
+          "question": "Who led Rwanda after the genocide?",
+          "options": ["Kofi Annan", "Paul Kagame", "Julius Nyerere", "Desmond Tutu"],
+          "correct": 1,
+          "explanation": "Paul Kagame led the RPF and took control of Rwanda after the genocide.",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Rwanda_map.png/800px-Rwanda_map.png"
+        },
+        {
+          "id": 2,
+          "question": "What is one of Rwanda's key achievements post-genocide?",
+          "options": ["Becoming isolationist", "Rapid economic development and ICT advancements", "Reverting to colonial rule", "Avoiding international relations"],
+          "correct": 1,
+          "explanation": "Rwanda has achieved rapid economic development and become a leader in ICT (Information and Communication Technology).",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Rwanda_map.png/800px-Rwanda_map.png"
+        }
+      ]
+    }
+  ]
+}

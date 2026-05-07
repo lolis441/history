@@ -1,0 +1,70 @@
+{
+  "videos": [
+    {
+      "id": 1,
+      "title": "Ancient Kingdoms of Rwanda",
+      "description": "Explore the pre-colonial Kingdom of Rwanda, its social structures, and the three main ethnic groups: Tutsi, Hutu, and Twa.",
+      "section": "Pre-Colonial Era",
+      "sectionId": 1,
+      "duration": "8:32",
+      "thumbnail": "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
+      "videoId": "dQw4w9WgXcQ",
+      "transcript": "In this video, we explore the fascinating history of pre-colonial Rwanda. The Kingdom of Rwanda was established around the 11th century and was characterized by a complex social hierarchy based on cattle ownership and agricultural production. The three main ethnic groups - the Tutsi pastoralists, Hutu agriculturalists, and Twa hunter-gatherers - coexisted with distinct but interconnected roles. Discover how this ancient kingdom functioned and what changed with the arrival of colonizers."
+    },
+    {
+      "id": 2,
+      "title": "European Colonization of Rwanda",
+      "description": "Learn how German and then Belgian colonizers fundamentally transformed Rwandan society through policies that deepened ethnic divisions.",
+      "section": "Colonial Period",
+      "sectionId": 2,
+      "duration": "10:15",
+      "thumbnail": "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
+      "videoId": "dQw4w9WgXcQ",
+      "transcript": "This video examines the colonial period in Rwanda, starting with German colonization in 1897. Following World War I, Belgium took control and implemented policies that had lasting consequences. Most notably, the Belgian administration introduced identity cards that classified citizens by ethnicity, a policy that would later be used to organize the genocide. Through colonial rule, Rwanda experienced economic changes, missionary activities, and the introduction of new administrative structures that fundamentally altered traditional governance."
+    },
+    {
+      "id": 3,
+      "title": "The 1994 Rwandan Genocide",
+      "description": "A documentary-style exploration of the tragic events of 1994, the circumstances that led to it, and its immediate aftermath.",
+      "section": "1994 Genocide",
+      "sectionId": 3,
+      "duration": "12:47",
+      "thumbnail": "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
+      "videoId": "dQw4w9WgXcQ",
+      "transcript": "This is a sensitive but important documentary about the 1994 Rwandan Genocide. On April 6, 1994, the assassination of President Juvénal Habyarimana triggered one of the fastest and most brutal genocides in modern history. In just 100 days, approximately 800,000 people were killed. This video examines the historical context, the triggers, the progression of violence, and the international response. We honor the memory of those lost and reflect on lessons for preventing such atrocities in the future."
+    },
+    {
+      "id": 4,
+      "title": "Rwanda's Extraordinary Recovery",
+      "description": "Witness Rwanda's transformation from post-genocide devastation to becoming a beacon of peace, unity, and technological innovation.",
+      "section": "Post-Genocide Era",
+      "sectionId": 4,
+      "duration": "11:03",
+      "thumbnail": "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
+      "videoId": "dQw4w9WgXcQ",
+      "transcript": "Following the genocide, Rwanda faced the enormous challenge of rebuilding. Under the leadership of Paul Kagame, Rwanda implemented national unity programs and truth and reconciliation efforts. This video showcases Rwanda's remarkable transformation: from a nation in ruins to a leader in African economic development and ICT innovation. Today, Rwanda is known for its recovery, peace-building initiatives, and rapid technological advancement. Learn how the Rwandan people have worked to heal and build a better future."
+    },
+    {
+      "id": 5,
+      "title": "The Role of Media During the Genocide",
+      "description": "An analysis of how radio propaganda was used during the genocide and its impact on the violence.",
+      "section": "1994 Genocide",
+      "sectionId": 3,
+      "duration": "7:22",
+      "thumbnail": "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
+      "videoId": "dQw4w9WgXcQ",
+      "transcript": "Radio played a crucial role during the 1994 genocide. Radio Télévision Libre des Mille Collines (RTLM) broadcast propaganda and specific instructions about where to find victims. This video explores how media was weaponized, the language used to dehumanize targeted groups, and the lasting impact of propaganda. Understanding this dark chapter helps us recognize and combat hate speech in modern times."
+    },
+    {
+      "id": 6,
+      "title": "The Gacaca Courts: Traditional Justice",
+      "description": "Discover how Rwanda's traditional Gacaca courts were revived to heal communities and pursue reconciliation justice.",
+      "section": "Post-Genocide Era",
+      "sectionId": 4,
+      "duration": "9:18",
+      "thumbnail": "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
+      "videoId": "dQw4w9WgXcQ",
+      "transcript": "Rather than relying solely on formal courts, Rwanda implemented Gacaca courts - a traditional justice mechanism where community members gather to discuss crimes and work toward reconciliation. This innovative approach combined traditional conflict resolution with the need for accountability. The Gacaca courts allowed victims to be heard, perpetrators to confess, and communities to begin healing together. This video examines this unique model of transitional justice."
+    }
+  ]
+}

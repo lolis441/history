@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rwandan History - Learn & Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <div class="header-left">
+                <h1>🇷🇼 Rwandan History Academy</h1>
+                <p class="tagline">Learn, Question, Master the History of Rwanda</p>
+            </div>
+            <div class="auth-buttons">
+                <button class="btn-sign-in" id="signInBtn" onclick="openSignInModal()">Sign In</button>
+                <button class="btn-sign-out hidden" id="signOutBtn" onclick="signOut()">Sign Out</button>
+                <span class="user-name" id="userName"></span>
+            </div>
+        </div>
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <p class="progress-text"><span id="completedCount">0</span>/4 Sections Completed</p>
+    </header>
+
+    <!-- Sign In Modal -->
+    <div class="modal hidden" id="signInModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeSignInModal()">×</button>
+            <h2>Welcome to Rwanda History Academy</h2>
+            <form id="signInForm" onsubmit="handleSignIn(event)">
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required placeholder="Enter your email">
+                </div>
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required placeholder="Enter your password">
+                </div>
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" id="rememberMe" name="rememberMe">
+                        Remember me
+                    </label>
+                </div>
+                <button type="submit" class="btn-primary">Sign In</button>
+            </form>
+            <p class="signup-link">Don't have an account? <a href="#" onclick="switchToSignUp(event)">Sign Up</a></p>
+        </div>
+    </div>
+
+    <!-- Sign Up Modal -->
+    <div class="modal hidden" id="signUpModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeSignUpModal()">×</button>
+            <h2>Create Your Account</h2>
+            <form id="signUpForm" onsubmit="handleSignUp(event)">
+                <div class="form-group">
+                    <label for="fullName">Full Name:</label>
+                    <input type="text" id="fullName" name="fullName" required placeholder="Enter your full name">
+                </div>
+                <div class="form-group">
+                    <label for="signupEmail">Email:</label>
+                    <input type="email" id="signupEmail" name="signupEmail" required placeholder="Enter your email">
+                </div>
+                <div class="form-group">
+                    <label for="signupPassword">Password:</label>
+                    <input type="password" id="signupPassword" name="signupPassword" required placeholder="Enter your password">
+                </div>
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password:</label>
+                    <input type="password" id="confirmPassword" name="confirmPassword" required placeholder="Confirm your password">
+                </div>
+                <button type="submit" class="btn-primary">Create Account</button>
+            </form>
+            <p class="signup-link">Already have an account? <a href="#" onclick="switchToSignIn(event)">Sign In</a></p>
+        </div>
+    </div>
+
+    <main class="container">
+        <div class="dashboard">
+            <div class="dashboard-card">
+                <h3>Learning Dashboard</h3>
+                <p id="dashboardCompleted">0 / 0 sections complete</p>
+                <p id="dashboardScore">Best average score: 0%</p>
+            </div>
+            <button class="btn-primary hidden" id="resumeBtn" onclick="resumeLastQuiz()">Resume Last Quiz</button>
+        </div>
+
+        <div class="tab-navigation">
+            <button class="tab-btn active" onclick="switchTab('lessons')">📚 Lessons</button>
+            <button class="tab-btn" onclick="switchTab('videos')">🎥 Educational Videos</button>
+        </div>
+
+        <div class="lesson-menu" id="lessonMenu">
+            <!-- Lessons will be populated here -->
+        </div>
+
+        <div class="videos-menu hidden" id="videosMenu">
+            <!-- Videos will be populated here -->
+        </div>
+
+        <div class="video-player hidden" id="videoPlayer">
+            <button class="back-btn" onclick="closeVideoPlayer()">← Back to Videos</button>
+            <div class="player-container">
+                <iframe id="videoFrame" width="100%" height="600" src="" frameborder="0" allowfullscreen></iframe>
+            </div>
+            <div class="video-info">
+                <h2 id="videoTitle"></h2>
+                <p id="videoDescription"></p>
+                <div class="video-metadata">
+                    <span class="video-section" id="videoSection"></span>
+                    <span class="video-duration" id="videoDuration"></span>
+                </div>
+                <div class="video-link-row">
+                    <a href="#" id="videoLink" target="_blank" rel="noopener noreferrer" class="btn-link">Open on YouTube</a>
+                </div>
+                <div class="transcript-section hidden" id="transcriptSection">
+                    <h3>Video Transcript</h3>
+                    <p id="videoTranscript"></p>
+                </div>
+                <button class="btn-secondary" onclick="toggleTranscript()">Show Transcript</button>
+            </div>
+        </div>
+
+        <div class="learning-view hidden" id="learningView">
+            <button class="back-btn" onclick="goBackToMenu()">← Back to Menu</button>
+            <div class="lesson-content">
+                <div class="lesson-header">
+                    <h2 id="lessonTitle"></h2>
+                    <p id="lessonDescription"></p>
+                </div>
+                <div class="lesson-image">
+                    <img id="lessonImage" src="" alt="Lesson image">
+                </div>
+                <div class="lesson-text" id="lessonText"></div>
+                <button class="btn-primary" onclick="startQuiz()">Ready to Test Your Knowledge? →</button>
+            </div>
+        </div>
+
+        <div class="quiz-view hidden" id="quizView">
+            <button class="back-btn" onclick="goBackToLearning()">← Back to Lesson</button>
+            <div class="quiz-container">
+                <div class="quiz-header">
+                    <h2>Quiz: <span id="quizTitle"></span></h2>
+                    <div class="quiz-progress">
+                        <span id="questionNumber">1</span> / <span id="totalQuestions">2</span>
+                    </div>
+                </div>
+
+                <div class="question-container">
+                    <h3 id="questionText"></h3>
+                    <img id="questionImage" src="" alt="Question image" class="question-image">
+                    <div class="answer-input">
+                        <label for="answerInput">Your Answer:</label>
+                        <input type="text" id="answerInput" placeholder="Type your answer here">
+                    </div>
+                </div>
+
+                <div class="quiz-actions">
+                    <button class="btn-secondary hidden" id="nextBtn" onclick="nextQuestion()">Next Question →</button>
+                </div>
+
+                <div class="explanation hidden" id="explanationContainer">
+                    <p id="explanation"></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="quiz-results hidden" id="quizResults">
+            <button class="back-btn" onclick="goBackToMenu()">← Back to Menu</button>
+            <div class="results-container">
+                <h2>Quiz Complete! 🎉</h2>
+                <div class="score-circle">
+                    <div class="score-text">
+                        <span class="score-number" id="scoreNumber">0</span>%
+                    </div>
+                </div>
+                <p id="resultsMessage"></p>
+                <div class="results-details">
+                    <p>You answered <strong id="correctAnswers">0</strong> out of <strong id="totalAnswers">0</strong> questions correctly.</p>
+                </div>
+                <button class="btn-primary" onclick="retakeQuiz()">Retake Quiz</button>
+                <button class="btn-secondary" onclick="goBackToMenu()">Back to Menu</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Rwandan History Academy | Learn. Question. Remember.</p>
+    </footer>
+
+    <script src="auth.js"></script>
+    <script src="quiz.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
